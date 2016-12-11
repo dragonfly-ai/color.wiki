@@ -4,8 +4,8 @@
 <a href="https://en.wikipedia.org/wiki/HSL_and_HSV">HSV</a>,
 <a href="https://en.wikipedia.org/wiki/CMYK_color_model">CMYK</a>,
 <a href="https://en.wikipedia.org/wiki/CIE_1931_color_space">CIE XYZ</a>,
-<a href="https://en.wikipedia.org/wiki/Lab_color_space">CIE L*a*b*</a>,
-and <a href="https://en.wikipedia.org/wiki/CIELUV">CIE L*u*v*</a>.
+<a href="https://en.wikipedia.org/wiki/Lab_color_space">CIE L\*a\*b\*</a>,
+and <a href="https://en.wikipedia.org/wiki/CIELUV">CIE L\*u\*v\*</a>.
 
 You can access this library's utilities from both Scala and Javascript.
 Please refer to the Scaladoc, or the Javascript documentation, depending on your requirements.
