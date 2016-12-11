@@ -1,7 +1,11 @@
 <a href="http://dragonfly.ai">dragonfly.ai</a> Color offers a growing number of digital color utilities including conversions to and from the following color spaces:
-<a href="">RGB</a>,
-<a href="">CMYK,
-<a href="">HSL,
-<a href="">HSV,XYZ, <a href="https://en.wikipedia.org/wiki/Lab_color_space">L*a*b*</a>, and LUV
+<a href="https://en.wikipedia.org/wiki/RGB_color_space">RGB</a>,
+<a href="https://en.wikipedia.org/wiki/HSL_and_HSV">HSL</a>,
+<a href="https://en.wikipedia.org/wiki/HSL_and_HSV">HSV</a>,
+<a href="https://en.wikipedia.org/wiki/CMYK_color_model">CMYK</a>,
+<a href="https://en.wikipedia.org/wiki/CIE_XYZ">XYZ</a>,
+<a href="https://en.wikipedia.org/wiki/Lab_color_space">CIE L*a*b*</a>,
+and <a href="https://en.wikipedia.org/wiki/CIELUV">CIE L*u*v*</a>.
 
-in both Scala and Javascript.
+You can access this library's utilities from both Scala and Javascript.
+Please refer to the Scaladoc, or the Javascript documentation, depending on your requirements.
