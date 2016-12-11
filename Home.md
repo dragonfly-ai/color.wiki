@@ -8,4 +8,4 @@
 and <a href="https://en.wikipedia.org/wiki/CIELUV">CIE L\*u\*v\*</a>.
 
 You can access this library's utilities from both Scala and Javascript.
-Please refer to the Scaladoc, or the Javascript documentation, depending on your requirements.
+Please refer to the <a href="http://dragonfly.ai/docs/scaladoc/color/ai/dragonfly/color/index.html">Scaladoc</a>, or the Javascript documentation, depending on your requirements.
