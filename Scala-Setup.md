@@ -2,4 +2,5 @@ To include the dragonfly.ai Color library in Scala projects, add the following l
 <pre>
 resolvers += "dragonfly.ai" at "http://code.dragonfly.ai/"
 libraryDependencies += "ai.dragonfly.code" %% "color" % "0.1"
-</pre>
+</pre><br />
+Next, refer to the <a href="http://dragonfly.ai/docs/scaladoc/color/ai/dragonfly/color/index.html">Scala Documentation</a>
