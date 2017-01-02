@@ -1,9 +1,9 @@
 Create new colors in RGB space:<br />
 <pre>
 var clr = Color();  // get a new Color Instance
-var rgba0 = clr.RGBA(155, 64, 100);  // opaque color
-var rgba1 = clr.RGBA(255, 255, 255, 128);  // alpha channel
-var rgba2 = clr.random();  // random rgba color
+var argb0 = clr.RGBA(155, 64, 100);  // opaque color
+var argb1 = clr.RGBA(255, 255, 255, 128);  // alpha channel
+var argb2 = clr.random();  // random rgba color
 </pre>
 Blend two colors according to their alpha channels:<br />
 <pre>
@@ -12,12 +12,12 @@ blended.toString() // returns "RGBA(155,64,100,255)"
 </pre>
 Compute a weighted average between two colors in RGB space:<br />
 <pre>
-var weightedAvg = clr.weightedAverage(rgba0, 0.25, rgba1, 0.75);
+var weightedAvg = clr.weightedAverage(argb0, 0.25, rgba1, 0.75);
 weightedAvg.toString(); // returns "RGBA(230,207,216,159)"
 </pre>
 Compute euclidean distance between two colors in RGB Space:<br />
 <pre>
-var distance = rgba0.distanceTo(rgba1);  // sets distance to 265.52965936030574
+var distance = rgba0.distanceTo(argb1);  // sets distance to 265.52965936030574
 </pre>
 Validate input values: <br />
 <pre>
