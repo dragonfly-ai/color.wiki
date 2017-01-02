@@ -22,7 +22,7 @@ var distance = rgba0.distanceTo(argb1);  // sets distance to 265.52965936030574
 Validate input values: <br />
 <pre>
 try {
-  var rgba2 = clr.RGBA(300, 158, 33);  // throws ai.dragonfly.color.ColorComponentOutOfRangeException
+  var argb2 = clr.RGBA(300, 158, 33);  // throws ai.dragonfly.color.ColorComponentOutOfRangeException
 } catch (e) {
   console.log(e);  // prints: "ai.dragonfly.color.ColorComponentOutOfRangeException: Red 300 outside range [0-255]"
 }
